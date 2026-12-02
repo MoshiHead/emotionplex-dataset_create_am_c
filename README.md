@@ -1,5 +1,7 @@
 # EmotionPlex
 
+*** commit check ***
+
 <img width="3620" height="1272" alt="method_emotion-1" src="https://github.com/user-attachments/assets/2bb85ac0-2cc4-4dd8-9cba-296aee76d31f" />
 
 \
